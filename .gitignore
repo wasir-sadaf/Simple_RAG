@@ -1,0 +1,57 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# =====================
+# Virtual Environment
+# =====================
+venv/
+env/
+.venv/
+
+# =====================
+# Environment Variables (IMPORTANT)
+# =====================
+.env
+.env.local
+.env.*.local
+
+# =====================
+# IDEs
+# =====================
+.vscode/
+.idea/
+
+# =====================
+# OS Files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# RAG Data (do not commit datasets or indexes)
+# =====================
+data/
+db/
+
+# keep folder structure if needed
+!data/docs/.gitkeep
+!db/faiss_index/.gitkeep
+
+# =====================
+# FAISS / LangChain artifacts
+# =====================
+*.faiss
+*.pkl
+
+
+# =====================
+# Misc
+# =====================
+*.tmp
+*.bak
